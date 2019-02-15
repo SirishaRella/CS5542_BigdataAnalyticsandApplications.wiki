@@ -1,4 +1,4 @@
-** Fashion MNIST:**
+**Fashion MNIST:**
 ## Code - 1
 ![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/CS5542_ICP's/CS5542_ICP-3/Code%20-%201.PNG)
 ## Output - 1
