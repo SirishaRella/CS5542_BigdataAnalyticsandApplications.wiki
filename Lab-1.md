@@ -7,8 +7,6 @@
 ## 1. Dataset Description
 <a name="nlp"/>
 ## 2. Perform NLP on top of captions
-### a. Caption dataset 
-We have used [nutritionix](https://developer.nutritionix.com/) 
 <a name="statistics"/>
 ## 3. Image Statistics
 <a name="sift"/>
