@@ -39,3 +39,7 @@ ________________________________________________________________________________
 ## 4. Sample images and perform SIFT feature extraction
 
 ### Extraction of key features using SIFT for the extracted images using NLP and Lemmatization. 
+![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-1/Documentation/code1.PNG)
+![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-1/Documentation/sift.PNG)
+![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-1/Documentation/code2.PNG)
+![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-1/Documentation/sift2.PNG)
