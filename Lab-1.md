@@ -16,6 +16,7 @@
 ### d. Create empty folders for each keyword.
 ![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-1/documentation/create_empty_folders.PNG)
 ### e. After creating the StanforsCoreNLP pipeline, We create an empty Annotation and run the pipeline on each caption in caption dataset.
+![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-1/documentation/pipeline.PNG)
 ![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-1/documentation/annotation.PNG)
 ### f. Now performing Lemmatization on the CoreAnnotations to find whether the caption consists keyword.
 ### g. If a caption contains the keyword then we find its image file name and copy it to corresponding keyword folders.
