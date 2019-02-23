@@ -5,7 +5,7 @@
 **[4. Sample images and perform SIFT feature extraction](#sift)**<br>
 <a name="datset_description"/>
 ## 1. Dataset Description
-![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/tree/master/Lab-1/documentation/caption_dataset.PNG)
+![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-1/documentation/caption_dataset.PNG)
 <a name="nlp"/>
 ## 2. Perform NLP on top of captions
 ### a. Caption dataset contains the captions with its corresponding image file name.
