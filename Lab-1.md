@@ -4,11 +4,11 @@
 **[3. Image Statistics](#statistics)**<br>
 **[4. Sample images and perform SIFT feature extraction](#sift)**<br>
 <a name="datset_description"/>
-## 1. Dataset Description<br>
+## 1. Dataset Description
 <a name="nlp"/>
-## 2. Perform NLP on top of captions<br>
+## 2. Perform NLP on top of captions
 <a name="statistics"/>
-## 3. Image Statistics<br>
+## 3. Image Statistics
 <a name="sift"/>
-## 4. Sample images and perform SIFT feature extractio
+## 4. Sample images and perform SIFT feature extraction
 
