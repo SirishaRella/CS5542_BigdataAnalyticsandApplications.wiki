@@ -6,6 +6,7 @@
 <a name="datset_description"/>
 _________________________________________________________________________________________________________________________
 ## 1. Dataset
+Used flickr30 dataset to retrieve the images related to basketball, baseball and football.
 ![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-1/documentation/caption_dataset.PNG)
 <a name="nlp"/>
 __________________________________________________________________________________________________________________________
