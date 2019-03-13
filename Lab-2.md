@@ -18,7 +18,7 @@
 ![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-2/Documentation/output.PNG)
 
 # Accuracy:
-![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-2/Documentation/sequence%20matcher.PNG)
+![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-2/sequence%20matcher.PNG)
 
 ![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-2/Documentation/Accuracy.PNG)
 
