@@ -1,3 +1,4 @@
-## Objectives:
-**[1. Image Caption Generator]**<br>
-**[2. Data Analytics based on Unsupervised Learning]**<br>
+# Objectives:
+1. Image Caption Generator
+2. Data Analytics based on Unsupervised Learning
+____________________________________________________________________________________________________________________________
