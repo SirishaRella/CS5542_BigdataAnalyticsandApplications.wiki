@@ -2,7 +2,7 @@
 ![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/CS5542_ICP's/CS5542_ICP-9/DOCUMENTATION/layers.JPG)
 
 # HyperParameters:
-![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/CS5542_ICP's/CS5542_ICP-9/DOCUMENTATION/hyrparameters.JPG)
+![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/CS5542_ICP's/CS5542_ICP-9/DOCUMENTATION/hyperparameters.JPG)
 
 # Reconstruction using Matplotlib:
 ![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/CS5542_ICP's/CS5542_ICP-9/DOCUMENTATION/plotting.JPG)
