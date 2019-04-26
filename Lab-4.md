@@ -20,3 +20,5 @@ Used Lab-3 image caption generator model with keras to train the model.
 
 # Output:
 Took a sample test video link from youtube, broke the video into frames and generated captions for each frame which ultimately combined to form a commentary for the video
+
+![](https://github.com/SirishaRella/CS5542_BigdataAnalyticsandApplications/blob/master/Lab-4/Documentation/output.JPG)
